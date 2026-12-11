@@ -45,3 +45,4 @@ Yes — generate any image via Aurora without filters.
 ## License
 
 MIT
+ 
